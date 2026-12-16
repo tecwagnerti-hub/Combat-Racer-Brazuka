@@ -1,0 +1,6 @@
+{
+  "name": "NitroBlur Horizon",
+  "description": "Arcade 3D combat racing game with 12 cars, dynamic Blur-style chase camera, 8 tactical power-ups, 4 car categories, and vibrant Horizon Chase Turbo low-poly circuits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">NitroBlur</string>
+    <string name="cd_hero_banner">Ilustração principal de corrida NitroBlur Horizon</string>
+    <string name="cd_track_banner">Prévia visual do circuito selecionado</string>
+    <string name="cd_pause_game">Pausar corrida</string>
+    <string name="cd_steer_left">Virar para a esquerda</string>
+    <string name="cd_steer_right">Virar para a direita</string>
+    <string name="cd_drift_brake">Frear e fazer drift</string>
+    <string name="cd_fire_powerup">Disparar power-up</string>
+    <string name="cd_fire_backward">Disparar power-up para trás</string>
+    <string name="cd_swap_powerup">Trocar slot de power-up</string>
+    <string name="cd_drop_powerup">Descartar power-up</string>
+    <string name="cd_back">Voltar</string>
+</resources>
